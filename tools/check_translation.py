@@ -21,6 +21,8 @@ import re
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 def main():
     root = Path(__file__).parent.parent
     assets_dir = root / "assets"
